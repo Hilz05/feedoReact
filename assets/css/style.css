@@ -1,0 +1,931 @@
+:root{--navy:#0b2a5b;--navy2:#071c3f;--amber:#f5a300;--soft:#f1f4f9;--ink:#16202e;--line:#d9e0eb}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,6vw,4.2rem)}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);color:var(--navy)}
+h3{font-size:1.4rem}
+a{color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:3.5rem 1.25rem}
+
+/* Top bar and menu */
+.top{border-bottom:1px solid var(--line)}
+.top .in{max-width:1180px;margin:auto;padding:.5rem 1.25rem;display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.9rem}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.bar{max-width:1180px;margin:auto;padding:.7rem 1.25rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font:700 1.9rem "Barlow Condensed";text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.logo i{width:14px;height:24px;background:var(--amber);border-radius:50% 50% 50% 50%/65% 65% 35% 35%}
+.logo small{font:500 .65rem Barlow;display:block;margin-top:-.3rem}
+nav{display:flex;flex-wrap:wrap;margin-left:auto;align-items:center}
+nav a{text-decoration:none;padding:.5rem .7rem;font-weight:500;font-size:.95rem;border-bottom:3px solid transparent}
+nav a.on{border-color:var(--amber);color:var(--amber)}
+
+/* Buttons */
+.btn,nav a.cta{background:var(--amber);color:#1a1200;border-radius:999px;padding:.6rem 1.3rem;font:600 1rem Barlow;text-decoration:none;display:inline-block;border:0}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn.navy{background:var(--navy);color:#fff}
+
+/* Hero */
+.hero{position:relative;background:var(--navy2);color:#fff;overflow:hidden}
+.hero-photo{position:absolute;right:0;top:0;bottom:0;width:62%;background-size:cover;background-position:center}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy2),rgba(7,28,63,.35) 45%,transparent)}
+.hero .wrap{position:relative;padding:4.5rem 1.25rem 5rem}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lead{max-width:30rem;font-size:1.25rem}
+@media(max-width:760px){.hero-photo{width:100%;opacity:.35}}
+
+/* Values strip */
+.values{background:var(--navy);color:#fff}
+.values .wrap{padding:1.3rem 1.25rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.values div{text-align:center;font:700 1.25rem "Barlow Condensed";border-left:1px solid rgba(255,255,255,.15)}
+.values div:first-child{border:0}
+
+/* Service cards */
+.core h2{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem}
+.card{border:1px solid var(--line);border-radius:6px;text-decoration:none;text-align:center;padding-bottom:1rem;overflow:hidden;display:block}
+.card img{width:100%;height:150px;object-fit:cover;display:block}
+.card h3{margin:.8rem .5rem .3rem}
+.card span{color:#b87800;font-weight:600;font-size:.9rem}
+
+/* Why choose + band */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem;align-items:center}
+.why{background:var(--soft)}
+.why img{width:100%;border-radius:6px;display:block}
+.checks{list-style:none;padding:0}
+.checks li{padding-left:1.7rem;position:relative;margin:.4rem 0}
+.checks li:before{content:"✓";position:absolute;left:0;color:var(--amber);font-weight:700}
+.band{background:var(--navy);color:#fff}
+.band .wrap{padding:1.6rem 1.25rem;display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.band h2{color:#fff;margin:0;font-size:1.7rem}
+.band p{margin:0}
+.band .btn{margin-left:auto}
+
+/* Footer */
+footer{background:var(--navy2);color:#cfd8e8}
+footer .wrap{padding:2rem 1.25rem;display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:space-between;font-size:.92rem}
+footer a{margin-right:.9rem}
+
+/* Inner page banner */
+.pagehead{background:var(--navy2);color:#fff;background-image:repeating-linear-gradient(135deg,#0b2a5b 0 18px,#09234c 18px 36px)}
+.pagehead .wrap{padding:3rem 1.25rem}
+.pagehead h1{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 .3rem}
+.pagehead p{margin:0}
+
+/* Shared helpers */
+.soft{background:var(--soft)}
+.top-align{align-items:start}
+.note{border-left:4px solid var(--amber);background:var(--soft);padding:1rem 1.2rem;border-radius:4px}
+
+/* About page */
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.value{background:var(--soft);border-top:4px solid var(--amber);border-radius:6px;padding:1.1rem}
+.value p{margin:.3rem 0 0;color:#566277}
+.person{text-align:center}
+.person img{width:100%;height:220px;object-fit:cover;border-radius:6px}
+
+/* Services page */
+.service-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem;align-items:center;margin-bottom:3rem}
+.service-row img{width:100%;height:280px;object-fit:cover;border-radius:6px}
+@media(min-width:700px){.service-row.flip img{order:2}}
+
+/* Products page */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.search-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-form input{flex:1;min-width:200px;padding:.7rem .8rem;border:1px solid var(--line);border-radius:4px;font:inherit}
+.search-form .btn{cursor:pointer}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-weight:500;font-size:.95rem}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.count{color:#566277;margin:.5rem 0 1.2rem}
+.product{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:6px;padding:1.2rem}
+.product .swatch{height:90px;border-radius:4px;margin-bottom:.9rem;border:1px solid var(--line)}
+.product .meta{color:#566277;margin:.2rem 0 1rem}
+
+/* Forms */
+.form-layout{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:3rem;align-items:start}
+@media(max-width:760px){.form-layout{grid-template-columns:1fr}}
+.info-list{list-style:none;padding:0}
+.info-list li{margin-bottom:1rem}
+label{display:block;font-weight:600;margin:1rem 0 .3rem}
+input[type=text],input[type=email],input[type=file],select,textarea{width:100%;padding:.7rem .8rem;border:1px solid var(--line);border-radius:4px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical}
+small{display:block;color:#566277;margin-top:.3rem}
+.field-error{display:block;color:#b3261e;font-size:.9rem;margin-top:.3rem}
+.alert{padding:1rem 1.2rem;border-radius:4px;margin-bottom:1rem}
+.alert.ok{background:#e3f6e8;color:#0d4a22}
+.alert.error{background:#fde8e6;color:#7a1a14}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+button.btn{cursor:pointer}
+
+
+/* Safety and quality section on the home page */
+.assure h2{text-align:center}
+.assure-intro{text-align:center;max-width:42rem;margin:0 auto 2rem;color:#566277}
+.assure .grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.cert-list{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:1.8rem}
+.cert{border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:.3rem .9rem;font-weight:600}
+.assure-link{text-align:center;margin-top:2rem}
+
+.values a{text-decoration:none}
+
+/* Contact page */
+.channels{display:flex;gap:.6rem;flex-wrap:wrap;margin:.5rem 0 1.5rem}
+.channel{border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:.4rem 1rem;font-weight:600;text-decoration:none}
+.channel:hover{background:var(--navy);color:#fff}
+.map-box{margin-top:1rem;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.map-box iframe{display:block;width:100%;height:380px;border:0}
+
+/* Make the first screen exactly the banner + values strip,
+   so "Our core services" only appears after scrolling */
+.hero{
+  min-height: calc(100vh - 175px);    /* fallback for older browsers */
+  min-height: calc(100svh - 175px);
+  display: flex;
+  align-items: center;                /* keeps the text vertically centred */
+}
+.hero .wrap{ width: 100%; }
+
+/* Scrolling home page */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section[id]{scroll-margin-top:70px}   /* keeps titles from hiding under the sticky menu */
+
+.section-head{padding-bottom:0}
+.section-head p{color:#566277;margin:0}
+h3.sub{color:var(--navy);margin-top:1.2rem}
+.center-link{text-align:center;margin-top:2rem}
+
+/* Each section fills the screen, so one scroll = one "page" (desktop with mouse/trackpad only) */
+@media (min-width: 900px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  section[data-snap]:not(.hero) {
+    min-height: calc(100vh - var(--hh, 66px));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;            /* centres the content vertically */
+  }
+  section[data-snap] > .wrap { width: 100%; }
+}
+
+
+/* ===== Transitions and animations ===== */
+header{transition:box-shadow .3s ease}
+header.scrolled{box-shadow:0 6px 18px rgba(0,0,0,.28)}
+nav a{transition:color .2s ease,border-color .2s ease}
+
+/* Hover polish (works for everyone) */
+.card,.product,.value{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.product:hover,.value:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(11,42,91,.16)}
+.card img{transition:transform .5s ease}
+.card:hover img{transform:scale(1.06)}
+.btn,.channel{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22)}
+
+@media (prefers-reduced-motion: no-preference) {
+
+
+  /* Banner text rises in one line at a time, photo settles slowly */
+  @keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  @keyframes settle{from{transform:scale(1.1)}to{transform:scale(1)}}
+  .hero .wrap > *{animation:riseIn .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero .wrap > :nth-child(1){animation-delay:.15s}
+  .hero .wrap > :nth-child(2){animation-delay:.30s}
+  .hero .wrap > :nth-child(3){animation-delay:.45s}
+  .hero .wrap > :nth-child(4){animation-delay:.60s}
+  .hero-photo{animation:settle 1.8s ease-out both}
+
+  /* Items slide up and fade in as you scroll to them (the script adds these classes) */
+  .reveal{opacity:0;transform:translateY(30px);
+          transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);
+          transition-delay:var(--d,0s)}
+  .reveal.in{opacity:1;transform:none}
+}
+
+/* shorter screens (most laptops): squeeze a little more */
+@media (min-width: 900px) and (pointer: fine) and (max-height: 820px) and (prefers-reduced-motion: no-preference) {
+  section[data-snap]:not(.hero) .wrap,
+  section[data-snap].wrap { padding-top: 1rem; padding-bottom: 1rem; }
+  section[data-snap] textarea { height: 80px; }
+  .product { padding: .9rem; }
+  .product .swatch, .product-photo { height: 64px; }
+  .grid { gap: .9rem; }
+}
+
+/* ===== Hover effects: menu, logo, buttons, links ===== */
+
+/* Menu links: turn amber with an amber underline */
+nav a:not(.cta):hover{color:var(--amber);border-color:var(--amber)}
+
+/* Logo: the amber drop bounces slightly */
+.logo i{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.logo:hover i{transform:translateY(-3px) scale(1.12)}
+
+/* All .btn buttons */
+.btn,nav a.cta{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn:hover,nav a.cta:hover{background:#ffb81f;transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.btn.navy:hover{background:#15407f;color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--navy);border-color:#fff}
+.btn:active,nav a.cta:active{transform:translateY(0);box-shadow:none}
+
+/* Contact channel pills (Call us, Email us, WhatsApp) */
+.channel:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(11,42,91,.18)}
+
+/* Product category chips */
+.chip{transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+.chip:hover{border-color:var(--navy);background:var(--soft);transform:translateY(-1px)}
+.chip.on:hover{background:var(--navy);color:#fff}
+
+/* Values strip links under the banner */
+.values a{transition:color .2s ease}
+.values a:hover{color:var(--amber)}
+
+/* Link text on service cards slides forward */
+.card span{display:inline-block;transition:transform .25s ease}
+.card:hover span{transform:translateX(5px)}
+
+/* Footer links and top info bar links */
+footer a{transition:color .2s ease}
+footer a:hover{color:var(--amber)}
+.info-list a,.note a{transition:color .2s ease}
+.info-list a:hover,.note a:hover{color:#b87800}
+
+/* Keyboard users get a visible outline too */
+a:focus-visible,button:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* Touch screens have no hover, so skip the lift there */
+@media (hover:none){
+  .btn:hover,nav a.cta:hover,.channel:hover,.chip:hover{transform:none;box-shadow:none}
+}
+
+
+/* ===== Services + Safety and quality share one screen ===== */
+section.pair[data-snap]{justify-content:center}
+.pair .core,.pair .assure{width:100%}
+
+@media (min-width: 900px) {
+  .pair .wrap{padding-top:.7rem;padding-bottom:.7rem}
+  .pair .core h2,.pair .assure h2{margin-bottom:.35em}
+  .pair .card img{height:clamp(80px,21vh,190px)}
+  .pair .card h3{font-size:1.2rem;margin:.5rem .5rem .1rem}
+  .pair .card{padding-bottom:.6rem}
+  .pair .assure-intro{font-size:.95rem;margin-bottom:1rem}
+  .pair .value{padding:.75rem .85rem}
+  .pair .value h3{font-size:1.1rem;margin-bottom:.2em}
+  .pair .value p{font-size:.88rem;line-height:1.4}
+  .pair .cert-list{margin-top:1rem}
+}
+/* shorter laptop screens */
+@media (min-width: 900px) and (max-height: 760px) {
+  .pair .wrap{padding-top:.4rem;padding-bottom:.4rem}
+  .pair .card img{height:clamp(70px,17vh,120px)}
+  .pair .assure-intro{margin-bottom:.6rem}
+  .pair .value p{font-size:.82rem;line-height:1.35}
+}
+
+
+/* Tighter spacing so each section fits on one screen (desktop) */
+@media (min-width: 900px) and (pointer: fine) {
+  section[data-snap]:not(.hero) .wrap,
+  section[data-snap].wrap { padding-top: 1.6rem; padding-bottom: 1.6rem; }
+  section[data-snap] textarea { height: 100px; }
+  section[data-snap] label { margin-top: .6rem; }
+}
+
+
+/* ===== Keep "About FEEDO" off the services + safety screen ===== */
+/* This block is always full screen height (screen minus the sticky menu), on every
+   desktop-width browser, so the next section starts below the fold. */
+@media (min-width: 900px) {
+  section.pair[data-snap]{
+    min-height: calc(100vh - 86px);
+    min-height: calc(100svh - 86px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+
+/* ===== Real FEEDO logo in the menu bar ===== */
+.logo img{display:block;height:56px;width:auto;transition:transform .3s ease,opacity .2s ease}
+.logo:hover img{transform:scale(1.03);opacity:.92}
+@media(max-width:560px){.logo img{height:44px}}
+
+
+/* ===== Smaller logo + first screen sized to fit exactly ===== */
+.logo img{height:46px}
+@media(max-width:560px){.logo img{height:38px}}
+
+/* Top bar + menu + banner + values strip = one screen, so "Safety First / Quality /
+   Innovation / Integrity" are no longer cut off at the bottom of the window. */
+.hero{
+  min-height: calc(100vh - 205px);
+  min-height: calc(100svh - 205px);
+}
+
+
+/* ===== "Why choose FEEDO?" amber banner with the circular plant photo ===== */
+.why-banner{
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;
+  background:var(--amber);color:#1a1200;
+  border-radius:8px 999px 999px 8px;      /* rounded right end wraps around the circle */
+  padding:1.1rem 1.1rem 1.1rem 3rem;
+  overflow:hidden;
+}
+.why-text{max-width:34rem}
+.why-banner h2{color:var(--navy)}
+.why-banner .checks li:before{color:var(--navy)}
+.why-circle{
+  flex:none;display:block;border-radius:50%;
+  width:clamp(240px,30vw,380px);height:auto;aspect-ratio:1;
+}
+@media(max-width:900px){
+  .why-banner{flex-direction:column-reverse;align-items:center;text-align:left;border-radius:24px;padding:1.5rem}
+  .why-circle{width:min(320px,80%)}
+}
+
+
+/* ===== Fix: keep the round photo a fixed size so the banner fits on one screen ===== */
+/* (the older ".why img{width:100%}" rule was stretching the photo across the whole banner) */
+.why .why-circle{
+  width:clamp(220px,50vh,360px);
+  height:auto;
+  aspect-ratio:1;
+  border-radius:50%;
+  flex:none;
+}
+.why-banner{padding:1rem 1rem 1rem 3rem}
+.why-text p{margin:.3rem 0 .6rem}
+.why-text .checks{margin:.4rem 0 1rem}
+@media(max-width:900px){
+  .why .why-circle{width:min(300px,80%)}
+  .why-banner{padding:1.5rem}
+}
+
+
+/* ===== Floating pill menu bar (white, rounded, sits over the banner) ===== */
+:root{--hdr:76px}
+
+/* slim dark info bar above the menu */
+.top{background:var(--navy2);color:#cfd8e8;border-bottom:0}
+.top .in{font-size:.85rem}
+
+/* the header itself is see-through; only the white bar is visible */
+header{background:transparent;color:var(--ink);padding:12px 1rem 0;pointer-events:none}
+header.scrolled{box-shadow:none}
+.bar{
+  pointer-events:auto;
+  max-width:1180px;margin:0 auto;height:64px;
+  padding:0 .6rem 0 1.2rem;gap:1rem;flex-wrap:nowrap;
+  background:#fff;border-radius:999px;
+  box-shadow:0 8px 26px rgba(7,28,63,.22);
+  transition:box-shadow .3s ease;
+}
+header.scrolled .bar{box-shadow:0 10px 30px rgba(7,28,63,.34)}
+.logo img{height:42px}
+
+/* links centred, navy text, amber underline slides in on hover / current section */
+header nav{margin:0 auto;gap:.15rem;flex-wrap:nowrap}
+header nav a{
+  color:var(--navy);position:relative;border:0;
+  padding:.5rem .8rem;font-weight:600;font-size:.97rem;white-space:nowrap;
+}
+header nav a::after{
+  content:"";position:absolute;left:.8rem;right:.8rem;bottom:.05rem;
+  height:3px;border-radius:3px;background:var(--amber);
+  transform:scaleX(0);transform-origin:left;transition:transform .25s ease;
+}
+header nav a:not(.cta):hover,header nav a.on{color:var(--navy);border-color:transparent}
+header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
+header .cta{flex:none;white-space:nowrap}
+
+/* desktop: the bar floats over the top of the banner and inner-page headings */
+@media(min-width:901px){
+  header{margin-bottom:calc(-1 * var(--hdr))}
+  .hero .wrap{padding-top:calc(var(--hdr) + 2.5rem)}
+  .pagehead .wrap{padding-top:calc(var(--hdr) + 2rem)}
+  .hero{
+    min-height:calc(100vh - 140px);
+    min-height:calc(100svh - 140px);
+  }
+}
+section[id]{scroll-margin-top:90px}
+
+/* phones and small tablets: normal white bar, links wrap underneath */
+@media(max-width:900px){
+  header{background:#fff;padding:.5rem;pointer-events:auto}
+  .bar{height:auto;flex-wrap:wrap;border-radius:22px;padding:.5rem .8rem;box-shadow:none}
+  header nav{margin:0;width:100%;flex-wrap:wrap;justify-content:center;order:3}
+  header .cta{margin-left:auto}
+}
+
+
+/* ===== Top contact bar removed: banner + values strip now fill the first screen ===== */
+@media(min-width:901px){
+  .hero{
+    min-height:calc(100vh - 95px);
+    min-height:calc(100svh - 95px);
+  }
+}
+
+
+/* ===== Home page first screen: banner + values strip fill the window exactly ===== */
+@media(min-width:901px){
+  .first-screen{
+    min-height:100vh;
+    min-height:100svh;
+    display:flex;
+    flex-direction:column;
+  }
+  .first-screen .hero{flex:1 1 auto;min-height:0}   /* banner takes whatever height the strip leaves */
+  .first-screen .values{flex:none}
+}
+
+
+/* ===== Mineral photos on product cards ===== */
+.product-photo{
+  display:block;width:100%;height:140px;
+  object-fit:cover;object-position:center 55%;
+  border-radius:4px;margin-bottom:.9rem;border:1px solid var(--line);
+  background:var(--soft);
+}
+
+
+/* ===== Product cards ===== */
+.product{display:flex;flex-direction:column}
+.product .meta{flex:1 0 auto;margin:.2rem 0 1rem}   /* text area stretches, pushing the button to the bottom */
+.product .btn{align-self:flex-start;margin-top:auto}
+.product .swatch{height:140px}                      /* colour-box fallback matches the photo height */
+
+
+/* ===== Frosted-glass header: content blurs as it scrolls behind the menu ===== */
+
+/* 1) a blurred band across the top of the window, fading out downward (appears once you scroll) */
+header::before{
+  content:"";
+  position:absolute;left:0;right:0;top:0;bottom:-26px;
+  z-index:-1;pointer-events:none;
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
+  opacity:0;
+  transition:opacity .3s ease;
+}
+header.scrolled::before{opacity:1}
+
+/* 2) the white bar turns into frosted glass once you scroll */
+.bar{
+  -webkit-backdrop-filter:blur(16px) saturate(1.5);
+  backdrop-filter:blur(16px) saturate(1.5);
+  transition:box-shadow .3s ease,background-color .3s ease;
+}
+header.scrolled .bar{background:rgba(255,255,255,.74)}
+
+/* phones: the whole strip is frosted */
+@media(max-width:900px){
+  header{background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  header::before{display:none}
+  header.scrolled .bar{background:transparent}
+}
+
+
+/* ===== Menu bar sits a little lower from the top of the window ===== */
+:root{--hdr:92px}                       /* bar height + the new gap above it (used to keep the banner text clear) */
+header{padding-top:28px}                /* was 12px */
+section[id]{scroll-margin-top:108px}    /* anchor links stop just under the lower bar */
+@media(max-width:900px){
+  header{padding-top:.5rem}             /* phones keep the compact strip */
+}
+
+
+/* Tighter gap under each section heading */
+@media (min-width: 900px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  section[data-snap]:not(.hero) > .wrap { margin-top: 0; margin-bottom: 0; }
+  section[data-snap]:not(.hero) .section-head + .wrap { padding-top: 1rem; }
+}
+.section-head + .wrap > * > h3.sub:first-child { margin-top: 0; }
+
+
+/* ===== Five service cards (added: petroleum products) ===== */
+.core .card{display:flex;flex-direction:column}
+.core .card h3{flex:1 0 auto;font-size:1.25rem}      /* long titles wrap; the link text stays on one line across cards */
+@media(min-width:1100px){
+  .core .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+
+
+/* ===== Petroleum: "what to have ready" box ===== */
+.service-row[id]{scroll-margin-top:120px}                 /* lands below the floating menu */
+.needs{background:var(--soft);border-left:4px solid var(--amber);border-radius:4px;padding:1rem 1.2rem;margin:1.1rem 0}
+.needs h3{font-size:1.15rem;margin:0 0 .3rem;color:var(--navy)}
+.needs .checks{margin:.3rem 0 .4rem}
+.needs-note{margin:.4rem 0 0;color:#566277;font-size:.92rem}
+
+.petro-box{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:6px;padding:.4rem 1.2rem 1.2rem;margin:1.2rem 0}
+.petro-box[hidden]{display:none}
+.petro-box h3{color:var(--navy);margin:.8rem 0 .2rem}
+.petro-note{margin:0 0 .4rem;color:#566277}
+input[type=date]{width:100%;padding:.7rem .8rem;border:1px solid var(--line);border-radius:4px;font:inherit;background:#fff;color:var(--ink)}
+
+
+/* ===== Petroleum page: the tank-farm photo covers the whole page ===== */
+.petro-page{
+  min-height:100vh;
+  color:#fff;
+  background-color:var(--navy2);
+  background-image:
+    linear-gradient(180deg, rgba(7,28,63,.84) 0%, rgba(7,28,63,.74) 45%, rgba(7,28,63,.90) 100%),
+    url('../img/petroleum-bg.avif');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;           /* the photo stays still while the text scrolls */
+}
+.petro-page .pagehead{background:none}
+.petro-page .pagehead .wrap{padding-top:calc(var(--hdr) + 3.5rem);padding-bottom:2rem}
+.petro-page h1,.petro-page h2{color:#fff}
+.petro-page h1{max-width:46rem;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.petro-page p{color:#e6ecf7}
+.petro-page .pagehead p{font-size:1.15rem;max-width:36rem}
+.petro-page .checks li{color:#fff}
+.petro-body{padding-top:1rem}
+.petro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem;align-items:start}
+.petro-page .needs{
+  margin:0;padding:1.4rem 1.5rem;color:#fff;
+  background:rgba(255,255,255,.10);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.18);border-left:4px solid var(--amber);
+}
+.petro-page .needs h3{color:var(--amber)}
+.petro-page .needs-note{color:#cfd8e8}
+.petro-page .needs .btn{margin-top:.6rem}
+.petro-back{margin:1.2rem 0 0}
+.petro-back a{color:#fff;text-decoration:underline}
+@media(max-width:900px){
+  .petro-page{background-attachment:scroll}
+  .petro-page .pagehead .wrap{padding-top:2.5rem}
+}
+
+/* ---- Add at the very bottom of assets/css/style.css ---- */
+
+/* Division cards on the Products page */
+.division-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-bottom:2.5rem}
+.division-grid .card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.division-grid .card:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.15);border-color:var(--navy)}
+.division-grid .card img{height:190px}
+.division-grid .card h3{font-size:1.8rem;color:var(--navy)}
+.division-text{margin:0 1rem .6rem;color:#566277}
+
+/* Breadcrumb inside a division */
+.crumbs{margin:0 0 1rem;color:#566277;font-size:.95rem}
+.crumbs a{color:var(--navy);font-weight:600}
+
+
+/* PRODUCT CATALOGUE */
+
+.products-page {
+    padding: 60px 0 80px;
+    min-height: 70vh;
+    background: #ffffff;
+}
+
+.catalogue-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.catalogue-heading .eyebrow {
+    color: #dca400;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.catalogue-heading h1 {
+    color: #102b50;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.catalogue-heading p {
+    color: #687386;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.category-grid,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.category-card,
+.product-card {
+    background: #f0f3f8;
+    border-top: 3px solid #e0aa00;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(16, 43, 80, 0.08);
+}
+
+.category-card {
+    text-decoration: none;
+    color: inherit;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.category-card:hover,
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 43, 80, .14);
+}
+
+.category-card img,
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    background: #e8edf4;
+}
+
+.category-content,
+.product-content {
+    padding: 18px;
+}
+
+.category-content h2,
+.product-content h3 {
+    color: #102b50;
+    margin: 0 0 10px;
+    font-size: 19px;
+}
+
+.category-content p,
+.product-content p {
+    color: #687386;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.category-content span {
+    display: inline-block;
+    color: #102b50;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.product-grade {
+    font-size: 12px;
+    color: #9b7500 !important;
+    font-weight: 600;
+}
+
+.product-content .btn {
+    display: inline-block;
+    background: #102b50;
+    color: #fff;
+    text-decoration: none;
+    padding: 11px 17px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.product-content .btn:hover {
+    background: #dca400;
+    color: #102b50;
+}
+
+.back-link {
+    display: block;
+    margin-bottom: 25px;
+    color: #102b50;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .category-grid,
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .category-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalogue-heading h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* =========================================
+   FEEDO PRODUCT CARDS
+========================================= */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+
+.product-card {
+    background: #f0f3f8;
+    border: 1px solid #d5dce7;
+    border-top: 4px solid #efa900;
+    border-radius: 8px;
+    padding: 20px;
+
+    /* Dark separation effect */
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.12),
+        0 12px 25px rgba(10, 30, 60, 0.10);
+
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.product-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.18),
+        0 18px 35px rgba(10, 30, 60, 0.18);
+
+    border-color: #efa900;
+}
+
+
+.product-card img {
+    width: 100%;
+    height: 152px;
+    object-fit: cover;
+    border-radius: 5px;
+    background: #e5eaf1;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    color: #101d2e;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.product-card .product-grade {
+    color: #6b7482;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.product-card .product-description {
+    color: #737d8b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.product-card .btn,
+.product-card .explore-btn {
+    display: inline-block;
+    background: #102f59;
+    color: #fff;
+    padding: 11px 23px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    width: fit-content;
+    margin-top: auto;
+    transition: background .2s ease;
+}
+
+.product-card .btn:hover,
+.product-card .explore-btn:hover {
+    background: #efa900;
+    color: #102f59;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Small tablets */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-card {
+        padding: 14px;
+    }
+
+    .product-card img {
+        height: 135px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 200px;
+    }
+}
+
+/* Remove underlining from product division cards */
+.division-card,
+.division-card:link,
+.division-card:visited,
+.division-card:hover,
+.division-card:active {
+    text-decoration: none !important;
+}
+
+/* Ensure all text inside the cards stays without underlining */
+.division-card h3,
+.division-card p,
+.division-card span {
+    text-decoration: none !important;
+}
+
+/* Keep a smooth hover effect */
+.division-card:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+/* Tighter gap between "Our core services" and "Safety and quality" */
+section.pair[data-snap]:not(.hero) .core.wrap{padding-bottom:0}
+section.pair[data-snap]:not(.hero) .assure > .wrap{padding-top:0}
+section.pair .core .grid{margin-bottom:0}
+section.pair .assure{margin-top:0}
+section.pair .assure h2{margin-top:0;padding-top:0}
+
+/* Products section: heading sits directly above the intro text */
+section#products[data-snap] .section-head{padding-bottom:0}
+section#products[data-snap] .section-head h2{margin-bottom:0}
+section#products[data-snap] .section-head + .wrap{padding-top:0}
+section#products .products-intro{margin-top:0}
+section#products .products-intro p{margin-top:.4rem}
+
+/* Products section starts on its own screen */
+@media (min-width: 900px) {
+  section#products[data-snap]{
+    box-sizing:border-box;
+    min-height:100vh;
+    padding-top:120px;       /* clears the sticky menu */
+    scroll-margin-top:0;     /* section top lines up with the top of the screen */
+    justify-content:center;
+  }
+}
+@media (max-width: 899px) {
+  section#products{padding-top:3rem}
+}
+
+/* Menu sits on the right of the bar */
+@media(min-width:901px){
+  header nav{margin-left:auto;margin-right:.4rem}
+}
+
+/* Product cards are links to the contact form */
+a.product-card{text-decoration:none;color:inherit;cursor:pointer}
+a.product-card h3{color:inherit}
+
+/* Icons inside the Call, Email and WhatsApp buttons */
+.channel{display:inline-flex;align-items:center;gap:.45rem}
+.channel svg{width:1.2em;height:1.2em;flex:none;fill:currentColor}
+.channel-wa svg{fill:#25D366;transition:fill .2s ease}
+.channel-wa:hover svg{fill:#fff}
+
+/* Call, Email and WhatsApp buttons stay on one line */
+.channels{flex-wrap:nowrap}
+.channel{white-space:nowrap}
+
+@media (max-width:480px){
+  .channels{gap:.4rem}
+  .channel{padding:.35rem .6rem;font-size:.85rem;gap:.3rem}
+  .channel svg{width:1.05em;height:1.05em}
+}
